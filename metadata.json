@@ -1,0 +1,6 @@
+{
+  "name": "مسابقة حفاظ القرآن الكبرى",
+  "description": "نظام تفاعلي متكامل لإدارة وتحكيم مسابقة حفظ القرآن الكريم الكبرى - مصمم للعرض على البروجيكتور مع تصدير كود Python PyQt6 لسطح المكتب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
